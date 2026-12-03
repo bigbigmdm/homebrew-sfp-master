@@ -4,7 +4,7 @@ cask "imsprog" do
 
   url "https://github.com/bigbigmdm/SFP-Master/releases/download/v#{version}/sfp-master-macos-arm64.dmg"
   name "IMSProg"
-  desc "GUI utility for SFP-modules data"
+  desc "GUI utility for SFP-modules data programming"
   homepage "https://github.com/bigbigmdm/SFP-Master"
 
   depends_on arch: :arm64
