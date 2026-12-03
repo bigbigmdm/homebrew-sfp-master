@@ -1,4 +1,4 @@
-# homebrew-imsprog
+# homebrew-sfp-master
 
 Self-hosted Homebrew Tap for [SFP-Master](https://github.com/bigbigmdm/SFP-Master)
 
