@@ -10,9 +10,7 @@ cask "imsprog" do
   depends_on arch: :arm64
   depends_on :macos
 
-  app "IMSProg.app"
-  app "IMSProg_editor.app"
-  app "IMSProg_database_update.app"
+  app "SFP-Master.app"
 
   zap :not_required
 end
