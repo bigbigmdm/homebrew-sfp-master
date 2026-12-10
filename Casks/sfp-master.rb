@@ -1,4 +1,4 @@
-cask "imsprog" do
+cask "sfp-master" do
   version "1.1.2"
   sha256 "fdb11741cbcf0d0f30f7a7a76325d71214d6203655b1a3f48357204fb3ac9a14"
 
