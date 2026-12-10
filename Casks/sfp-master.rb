@@ -3,7 +3,7 @@ cask "sfp-master" do
   sha256 "fdb11741cbcf0d0f30f7a7a76325d71214d6203655b1a3f48357204fb3ac9a14"
 
   url "https://github.com/bigbigmdm/SFP-Master/releases/download/v#{version}/sfp-master-macos-arm64.dmg"
-  name "IMSProg"
+  name "SFP-Master"
   desc "GUI utility for SFP-modules data programming"
   homepage "https://github.com/bigbigmdm/SFP-Master"
 
